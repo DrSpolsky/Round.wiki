@@ -1,0 +1,2 @@
+
+abaaa aaaaa ababb abbaa abbab baaba aaaaa aaabb abbab aaaba baaba abbab baaaa aaabb aabaa aaaaa baaba aabbb abaaa baaab baaba aabbb aabaa abaab aabaa babba babaa aabbb aaaaa baaba aabbb aaaaa abbba abbba aabaa abbaa baaab babaa aabbb aabaa abbaa babba abbab baabb aaabb abaaa aabaa abaaa aaabb abbab abbaa baaba abaab abbaa abbab babaa aabbb aabaa ababa abbba ababb aabaa
